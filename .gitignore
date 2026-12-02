@@ -1,0 +1,30 @@
+# Secretos y datos personales
+.env
+voz/muestras/*
+!voz/muestras/.gitkeep
+data/reels.db
+data/reels.db-*
+data/reel_activo.json
+
+# Generados
+salida/*
+!salida/.gitkeep
+logs/*
+!logs/.gitkeep
+stock/cache/*
+!stock/cache/.gitkeep
+musica/pistas/*
+!musica/pistas/.gitkeep
+clips/*
+!clips/.gitkeep
+
+# Entornos
+.venv/
+__pycache__/
+*.pyc
+remotion/node_modules/
+remotion/out/
+.DS_Store
+.remotion/
+.cache/
+data/velocidad_voz.json

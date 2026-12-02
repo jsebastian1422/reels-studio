@@ -1,0 +1,22 @@
+{
+  "escenas": [
+    {"id": "cielo-estrellado", "descripcion": "Cielo con estrellas que titilan en tres capas de paralaje y estrellas fugaces", "etiquetas": ["espacio", "noche", "calma", "fondo neutro"]},
+    {"id": "nebulosa", "descripcion": "Nubes de gas de colores (morado, rosa, azul) que se mueven despacio sobre estrellas", "etiquetas": ["espacio", "misterio", "color", "inspirador"]},
+    {"id": "galaxia", "descripcion": "Galaxia espiral de dos brazos que gira (el centro más rápido)", "etiquetas": ["espacio", "escala", "vía láctea", "universo"]},
+    {"id": "sistema-solar", "descripcion": "Sol al centro con seis planetas en órbitas inclinadas, que pasan por delante y por detrás", "etiquetas": ["espacio", "planetas", "órbitas", "educativo"]},
+    {"id": "planeta-tierra", "descripcion": "La Tierra girando: océanos, continentes y nubes que se mueven", "etiquetas": ["espacio", "tierra", "planeta"]},
+    {"id": "planeta-marte", "descripcion": "Marte girando, rojo con manchas y casquete polar", "etiquetas": ["espacio", "marte", "planeta", "exploración"]},
+    {"id": "planeta-jupiter", "descripcion": "Júpiter con bandas ondulantes y la Gran Mancha Roja", "etiquetas": ["espacio", "júpiter", "planeta", "gigante"]},
+    {"id": "planeta-saturno", "descripcion": "Saturno con bandas y anillos que pasan por delante y por detrás", "etiquetas": ["espacio", "saturno", "anillos", "planeta"]},
+    {"id": "luna", "descripcion": "La Luna con cráteres y mares girando despacio", "etiquetas": ["espacio", "luna", "noche"]},
+    {"id": "sol", "descripcion": "El Sol con granulación, corona que gira y una protuberancia que crece", "etiquetas": ["espacio", "sol", "estrella", "energía"]},
+    {"id": "agujero-negro", "descripcion": "Agujero negro con disco de acreción girando y arco de luz curvada por la gravedad", "etiquetas": ["espacio", "misterio", "gravedad", "tensión"]},
+    {"id": "cohete", "descripcion": "Cohete que entra desde abajo y vuela con llama, humo y estrellas pasando", "etiquetas": ["espacio", "lanzamiento", "velocidad", "exploración", "energético"]},
+    {"id": "astronauta", "descripcion": "Astronauta flotando sobre el horizonte de la Tierra, atado con un cable", "etiquetas": ["espacio", "astronauta", "humano", "ingravidez"]},
+    {"id": "asteroides", "descripcion": "Asteroides de distintos tamaños que cruzan y giran (efecto de profundidad)", "etiquetas": ["espacio", "peligro", "movimiento", "tensión"]}
+  ],
+  "lottie": [
+    {"id": "orbita-luna", "archivo": "lottie/orbita-luna.json", "titulo": "Planeta con luna en órbita", "autor": "Reels Studio", "fuente": "Creada para el proyecto", "url_fuente": "local", "licencia": "Propia (creada para Reels Studio)", "etiquetas": ["espacio", "órbita", "luna"]},
+    {"id": "estrella-brillante", "archivo": "lottie/estrella-brillante.json", "titulo": "Estrella que gira y brilla", "autor": "Reels Studio", "fuente": "Creada para el proyecto", "url_fuente": "local", "licencia": "Propia (creada para Reels Studio)", "etiquetas": ["estrella", "brillo", "destacado"]}
+  ]
+}
